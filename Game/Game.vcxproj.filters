@@ -1,0 +1,213 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="D----对象">
+      <UniqueIdentifier>{11e25ce7-eb57-4eaa-9134-63ebeb797260}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="D----对象\玩家">
+      <UniqueIdentifier>{020cfe94-c111-45a3-912e-c3d2708edd9e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C----场景">
+      <UniqueIdentifier>{b724abd8-b639-4ed4-abd5-a9921d4871bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="D----对象\飞船">
+      <UniqueIdentifier>{ad6c154e-dceb-4c12-a5a4-82ba2bfa07be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="D----对象\敌人">
+      <UniqueIdentifier>{35865a7f-18b9-4136-92d2-e01ffd12814c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="D----对象\动物">
+      <UniqueIdentifier>{41a7d17e-7dc9-4381-968e-6de71a35f858}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C----场景\飞走">
+      <UniqueIdentifier>{a8159d7e-493a-4a92-a9d9-4329932c3442}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C----场景\主">
+      <UniqueIdentifier>{94e4a56f-6b75-4ec2-8335-a5a85445b4f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="S----数据">
+      <UniqueIdentifier>{c81e279d-45f9-4e3b-9127-94b60a6bafa6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C----场景\结尾">
+      <UniqueIdentifier>{675a82f5-9691-4e8e-9f60-06be1046fb20}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="D----对象\整合">
+      <UniqueIdentifier>{1b0ea1db-fe4c-4a6b-a85e-88c21efc4209}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C----场景\标题场景">
+      <UniqueIdentifier>{a1243843-044f-4f09-a5ac-bea413985d80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="L----垃圾站">
+      <UniqueIdentifier>{72bea3c8-be74-483a-99ae-9d96921c71a8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="X----系统UI">
+      <UniqueIdentifier>{eb631f2c-7201-4682-85e9-5ffa7c33fba4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="D----对象\狼人">
+      <UniqueIdentifier>{96d1af42-f71a-4fdb-a3d9-47f7ee9fedef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="D----对象\一只箭">
+      <UniqueIdentifier>{e79feadc-cbc2-4875-8c2d-0313be4b2144}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C----场景\在宇宙">
+      <UniqueIdentifier>{31e5ba11-bb0a-45a0-b9f5-548fcb4e14b9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C----场景\陨落">
+      <UniqueIdentifier>{207eca8e-1c38-4cea-9030-3fddbef1fee1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="D----对象\宇宙星辰">
+      <UniqueIdentifier>{7d92880e-6fb3-4fd8-aa43-cdad786769c0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="stdafx.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="player.h">
+      <Filter>D----对象\玩家</Filter>
+    </ClInclude>
+    <ClInclude Include="SpaceCraft.h">
+      <Filter>D----对象\飞船</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy.h">
+      <Filter>D----对象\敌人</Filter>
+    </ClInclude>
+    <ClInclude Include="mySelf.h">
+      <Filter>D----对象\整合</Filter>
+    </ClInclude>
+    <ClInclude Include="Animal.h">
+      <Filter>D----对象\动物</Filter>
+    </ClInclude>
+    <ClInclude Include="flyAwayScene.h">
+      <Filter>C----场景\飞走</Filter>
+    </ClInclude>
+    <ClInclude Include="MainScene.h">
+      <Filter>C----场景\主</Filter>
+    </ClInclude>
+    <ClInclude Include="TitleScene.h">
+      <Filter>C----场景\标题场景</Filter>
+    </ClInclude>
+    <ClInclude Include="DataClass.h">
+      <Filter>S----数据</Filter>
+    </ClInclude>
+    <ClInclude Include="End.h">
+      <Filter>C----场景\结尾</Filter>
+    </ClInclude>
+    <ClInclude Include="mySystemUi.h">
+      <Filter>X----系统UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Monster.h">
+      <Filter>D----对象\狼人</Filter>
+    </ClInclude>
+    <ClInclude Include="Arrow.h">
+      <Filter>D----对象\一只箭</Filter>
+    </ClInclude>
+    <ClInclude Include="InSpaceScene.h">
+      <Filter>C----场景\在宇宙</Filter>
+    </ClInclude>
+    <ClInclude Include="FallingScene.h">
+      <Filter>C----场景\陨落</Filter>
+    </ClInclude>
+    <ClInclude Include="Star.h">
+      <Filter>D----对象\宇宙星辰</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="RUBBISH.cpp">
+      <Filter>L----垃圾站</Filter>
+    </ClCompile>
+    <ClCompile Include="Player.cpp">
+      <Filter>D----对象\玩家</Filter>
+    </ClCompile>
+    <ClCompile Include="SpaceCraft.cpp">
+      <Filter>D----对象\飞船</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy.cpp">
+      <Filter>D----对象\敌人</Filter>
+    </ClCompile>
+    <ClCompile Include="mySelf.cpp">
+      <Filter>D----对象\整合</Filter>
+    </ClCompile>
+    <ClCompile Include="Animal.cpp">
+      <Filter>D----对象\动物</Filter>
+    </ClCompile>
+    <ClCompile Include="flyAwayScene.cpp">
+      <Filter>C----场景\飞走</Filter>
+    </ClCompile>
+    <ClCompile Include="MainScene.cpp">
+      <Filter>C----场景\主</Filter>
+    </ClCompile>
+    <ClCompile Include="TitleScene.cpp">
+      <Filter>C----场景\标题场景</Filter>
+    </ClCompile>
+    <ClCompile Include="DataClass.cpp">
+      <Filter>S----数据</Filter>
+    </ClCompile>
+    <ClCompile Include="End.cpp">
+      <Filter>C----场景\结尾</Filter>
+    </ClCompile>
+    <ClCompile Include="mySystemUi.cpp">
+      <Filter>X----系统UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Monster.cpp">
+      <Filter>D----对象\狼人</Filter>
+    </ClCompile>
+    <ClCompile Include="Arrow.cpp">
+      <Filter>D----对象\一只箭</Filter>
+    </ClCompile>
+    <ClCompile Include="InSpaceScene.cpp">
+      <Filter>C----场景\在宇宙</Filter>
+    </ClCompile>
+    <ClCompile Include="FallingScene.cpp">
+      <Filter>C----场景\陨落</Filter>
+    </ClCompile>
+    <ClCompile Include="Star.cpp">
+      <Filter>D----对象\宇宙星辰</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Game.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Game.ico">
+      <Filter>资源文件</Filter>
+    </Image>
+    <Image Include="small.ico">
+      <Filter>资源文件</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt">
+      <Filter>源文件</Filter>
+    </Text>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,31 @@
+# 3ds Max Wavefront OBJ Exporter v0.97b - (c)2007 guruware
+# 创建的文件:21.04.2017 21:56:37
+
+newmtl DropShip_Mat
+	Ns 21.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.0980 0.1255 0.1647
+	Kd 0.0980 0.1255 0.1647
+	Ks 0.1260 0.1260 0.1260
+	Ke 0.0000 0.0000 0.0000
+	map_Ka G:\-----K2素材\4架高精度宇宙飞船3D模型\4架高精度宇宙飞船3D模型\SciFi_Pack\SciFi_Dropship\SciFi_Dropship-V-Ray\DropShip_Diffuse.jpg
+	map_Kd G:\-----K2素材\4架高精度宇宙飞船3D模型\4架高精度宇宙飞船3D模型\SciFi_Pack\SciFi_Dropship\SciFi_Dropship-V-Ray\DropShip_Diffuse.jpg
+	map_Ke DropShip_light.jpg
+	map_bump G:\-----K2素材\4架高精度宇宙飞船3D模型\4架高精度宇宙飞船3D模型\SciFi_Pack\SciFi_Dropship\SciFi_Dropship-V-Ray\DropShip_Bump.jpg
+	bump G:\-----K2素材\4架高精度宇宙飞船3D模型\4架高精度宇宙飞船3D模型\SciFi_Pack\SciFi_Dropship\SciFi_Dropship-V-Ray\DropShip_Bump.jpg
+
+newmtl DropShip_Glass
+	Ns 64.0000
+	Ni 1.5000
+	d 0.6800
+	Tr 0.3200
+	Tf 0.6800 0.6800 0.6800 
+	illum 2
+	Ka 0.0353 0.0510 0.0980
+	Kd 0.0353 0.0510 0.0980
+	Ks 1.3590 1.3590 1.3590
+	Ke 0.0000 0.0000 0.0000

@@ -1,0 +1,31 @@
+# 3ds Max Wavefront OBJ Exporter v0.97b - (c)2007 guruware
+# File Created: 26.04.2017 15:23:18
+
+newmtl _shitou9c34804d_dds
+	Ns 10.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.7000 0.7000 0.7000
+	Kd 0.7000 0.7000 0.7000
+	Ks 0.1000 0.1000 0.1000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka D:\Ëï¿µ\Ëï¿µ3d\bin\model\qnyhB\cshitoudeng\9c34804d.dds
+	map_Kd D:\Ëï¿µ\Ëï¿µ3d\bin\model\qnyhB\cshitoudeng\9c34804d.dds
+	map_d D:\Ëï¿µ\Ëï¿µ3d\bin\model\qnyhB\cshitoudeng\9c34804d.dds
+
+newmtl _shitou7642f85e_dds
+	Ns 10.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.7000 0.7000 0.7000
+	Kd 0.7000 0.7000 0.7000
+	Ks 0.1000 0.1000 0.1000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka D:\Ëï¿µ\Ëï¿µ3d\bin\model\qnyhB\cshitoudeng\7642f85e.dds
+	map_Kd D:\Ëï¿µ\Ëï¿µ3d\bin\model\qnyhB\cshitoudeng\7642f85e.dds

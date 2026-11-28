@@ -1,0 +1,548 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="%2a%2a%2a2D%2a%2a%2a">
+      <UniqueIdentifier>{df44482e-cdc6-4099-b0f3-f05013e8395e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a2D%2a%2a%2a\地图">
+      <UniqueIdentifier>{f575855a-8cf1-43e9-8b18-5db9d4cf1b46}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a2D%2a%2a%2a\动画">
+      <UniqueIdentifier>{9a36afa1-9d3c-4286-9592-1137a7005883}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a2D%2a%2a%2a\动画\加强">
+      <UniqueIdentifier>{ae6abd06-6f19-4980-aa2b-5eeceb3b3953}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a2D%2a%2a%2a\图片">
+      <UniqueIdentifier>{a36f0f14-613c-4f8c-ae5b-f141668e81f5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a2D%2a%2a%2a\图片\格子图">
+      <UniqueIdentifier>{1f7d4c4b-eaa8-47f0-a68b-c702162d3a0b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a2D%2a%2a%2a\UI">
+      <UniqueIdentifier>{4797159f-6290-44bd-a0ea-836c50a426e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a2D%2a%2a%2a\场景">
+      <UniqueIdentifier>{79327af1-3c6a-4b5c-a851-f444d823f396}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a2D%2a%2a%2a\对象">
+      <UniqueIdentifier>{612c0d25-a54a-453b-9032-eb53d0a47da9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a2D%2a%2a%2a\节点基类">
+      <UniqueIdentifier>{2de9c1e2-a085-4e6d-98cd-14c5ded33f42}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a">
+      <UniqueIdentifier>{9ce87288-4a61-4c43-81b6-7612e785684e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\-----3D_UI">
+      <UniqueIdentifier>{cf110a08-eac3-4503-bbd3-f0e10c408c2d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Y------引擎按钮">
+      <UniqueIdentifier>{c28a378a-902b-4c40-a60f-3e7ebb5a4983}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="W------纹理管理">
+      <UniqueIdentifier>{ce3a7972-5938-4a10-b624-9fdcb4acbec1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="W------文字处理类">
+      <UniqueIdentifier>{3b68bb78-9c66-4c7f-a7b1-6c68be6c2da1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="T------头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="S------数学">
+      <UniqueIdentifier>{17239b10-9fbd-4d6e-bbb0-786cb8d9d16e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="P------平台类">
+      <UniqueIdentifier>{a4c15939-4cad-4db3-a15e-88eb9b3d910e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Y------音乐">
+      <UniqueIdentifier>{f46162e4-52f8-4e5b-a274-ad06e0d6d99c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="J------几何形状">
+      <UniqueIdentifier>{040ddbdc-8791-4089-9b6b-4a2e372bd002}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="J------几何形状\画几何形状">
+      <UniqueIdentifier>{e375a588-afb1-4178-bcde-32bf7d2f79dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="J------几何形碰撞">
+      <UniqueIdentifier>{c3128846-5a53-4419-b5aa-09002496008d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="A------按键&amp;鼠标">
+      <UniqueIdentifier>{c7dc29ba-90c8-46e5-97bd-ad39b96ccb8b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\C-----场景">
+      <UniqueIdentifier>{f08ebefd-09a6-4d21-86df-0e281843efd0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\D-----地形">
+      <UniqueIdentifier>{e09581a9-554c-4f27-bab4-749cc83a3c41}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\J-----节点">
+      <UniqueIdentifier>{1e330963-7bab-46a3-847d-6970a359fc12}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\D-----对象">
+      <UniqueIdentifier>{c3c88478-60da-441b-9750-82a7f4ad6f4a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\S-----摄像机">
+      <UniqueIdentifier>{de8f36f8-8e08-4c31-8933-5622729d7e35}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\S-----鼠标拖拽">
+      <UniqueIdentifier>{93051dbc-cd62-4eb8-9151-a8593c2e966e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\S-----水~~~~">
+      <UniqueIdentifier>{6d6dd9f1-21dc-4ea4-9520-be08dfee250b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\T-----天空盒">
+      <UniqueIdentifier>{8aab4ff7-c367-4a86-a5a7-62f05b2ae607}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\Z-----植物">
+      <UniqueIdentifier>{81412b1f-e357-4b94-abee-626808d7a6c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\M----模型">
+      <UniqueIdentifier>{40035ea0-54b7-4f77-b3ac-0beff7121483}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\M----模型树">
+      <UniqueIdentifier>{c236ba3e-71b3-4e7d-928c-f143765bcd83}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Z------资源管理类">
+      <UniqueIdentifier>{629fd871-599e-4f20-b0c9-ae1fc403acf6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\J-----建筑">
+      <UniqueIdentifier>{2fd86fc2-84b4-4e54-800c-bb55bfad8b78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\T-----特效">
+      <UniqueIdentifier>{28fb4842-5318-4896-aa03-160a4c997392}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="H-----回调函数">
+      <UniqueIdentifier>{4d4d157f-d2cd-47b3-a3a6-670526920d0c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Z------字符转换">
+      <UniqueIdentifier>{b0b83f1d-6ac4-4f4a-9e46-0fccffe44882}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Z------资源合成">
+      <UniqueIdentifier>{bb41c366-3e51-4e91-bfd1-2ad2c82f4181}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\G-----公告板">
+      <UniqueIdentifier>{bd3bad1c-333d-44bb-8416-6c26d49cf1a5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\S-----摄像机\摄像机漫游">
+      <UniqueIdentifier>{d05a5399-380d-42bd-9fd1-d37400695ea4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="S-----视频">
+      <UniqueIdentifier>{b0a3a73f-a47b-4754-9052-34608ba170ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\L-----粒子">
+      <UniqueIdentifier>{e5fbe1ee-f439-42e3-b743-d0e499284829}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\Q-----球">
+      <UniqueIdentifier>{b874b182-cde0-4979-99a6-c576ee5afe5c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="%2a%2a%2a3D%2a%2a%2a\H-----盒子">
+      <UniqueIdentifier>{560d6fa1-335e-43f7-886c-9e1cf6295042}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="T-----加速特效">
+      <UniqueIdentifier>{01d90350-baea-4de0-90e6-28a47f51856d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="targetver.h">
+      <Filter>T------头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="User.h">
+      <Filter>Z------字符转换</Filter>
+    </ClInclude>
+    <ClInclude Include="Shape.h">
+      <Filter>J------几何形状</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\场景</Filter>
+    </ClInclude>
+    <ClInclude Include="SceneManage.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\场景</Filter>
+    </ClInclude>
+    <ClInclude Include="Animate.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\动画</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\动画</Filter>
+    </ClInclude>
+    <ClInclude Include="Object.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\对象</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjectManage.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\对象</Filter>
+    </ClInclude>
+    <ClInclude Include="Gizmo.h">
+      <Filter>J------几何形状\画几何形状</Filter>
+    </ClInclude>
+    <ClInclude Include="Node.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\节点基类</Filter>
+    </ClInclude>
+    <ClInclude Include="Collider.h">
+      <Filter>J------几何形碰撞</Filter>
+    </ClInclude>
+    <ClInclude Include="PlateForm.h">
+      <Filter>P------平台类</Filter>
+    </ClInclude>
+    <ClInclude Include="GLmath.h">
+      <Filter>S------数学</Filter>
+    </ClInclude>
+    <ClInclude Include="Picture.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\图片</Filter>
+    </ClInclude>
+    <ClInclude Include="TextureManager.h">
+      <Filter>W------纹理管理</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine.h">
+      <Filter>T------头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Audio4Bass.h">
+      <Filter>Y------音乐</Filter>
+    </ClInclude>
+    <ClInclude Include="bass.h">
+      <Filter>Y------音乐</Filter>
+    </ClInclude>
+    <ClInclude Include="Character.h">
+      <Filter>W------文字处理类</Filter>
+    </ClInclude>
+    <ClInclude Include="Button.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_Manage.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_Image.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Input.h">
+      <Filter>A------按键&amp;鼠标</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_Label.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation_UP.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\动画</Filter>
+    </ClInclude>
+    <ClInclude Include="AnimateEx.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\动画\加强</Filter>
+    </ClInclude>
+    <ClInclude Include="Map0.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\地图</Filter>
+    </ClInclude>
+    <ClInclude Include="MapEX.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\地图</Filter>
+    </ClInclude>
+    <ClInclude Include="GridPicture.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\图片\格子图</Filter>
+    </ClInclude>
+    <ClInclude Include="GridPictureEX.h">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\图片\格子图</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>T------头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene3D.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\C-----场景</Filter>
+    </ClInclude>
+    <ClInclude Include="Node3D.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\J-----节点</Filter>
+    </ClInclude>
+    <ClInclude Include="Cobject3D.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\D-----对象</Filter>
+    </ClInclude>
+    <ClInclude Include="CobjectManage3D.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\D-----对象</Filter>
+    </ClInclude>
+    <ClInclude Include="Terrain.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\D-----地形</Filter>
+    </ClInclude>
+    <ClInclude Include="MouseTrack.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\S-----鼠标拖拽</Filter>
+    </ClInclude>
+    <ClInclude Include="Water.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\S-----水~~~~</Filter>
+    </ClInclude>
+    <ClInclude Include="Button3D.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\-----3D_UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_3D.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\-----3D_UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_Image3D.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\-----3D_UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_Label3D.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\-----3D_UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_Manage3D.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\-----3D_UI</Filter>
+    </ClInclude>
+    <ClInclude Include="SkyBox.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\T-----天空盒</Filter>
+    </ClInclude>
+    <ClInclude Include="SceneManage3D.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\C-----场景</Filter>
+    </ClInclude>
+    <ClInclude Include="Board.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\G-----公告板</Filter>
+    </ClInclude>
+    <ClInclude Include="Plant.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\Z-----植物</Filter>
+    </ClInclude>
+    <ClInclude Include="freeCamera.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\S-----摄像机</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\S-----摄像机</Filter>
+    </ClInclude>
+    <ClInclude Include="EngineButton.h">
+      <Filter>Y------引擎按钮</Filter>
+    </ClInclude>
+    <ClInclude Include="GLFont.h">
+      <Filter>W------文字处理类</Filter>
+    </ClInclude>
+    <ClInclude Include="AnimateModel.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\M----模型</Filter>
+    </ClInclude>
+    <ClInclude Include="Model.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\M----模型</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelTree.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\M----模型树</Filter>
+    </ClInclude>
+    <ClInclude Include="ResouceManage.h">
+      <Filter>Z------资源管理类</Filter>
+    </ClInclude>
+    <ClInclude Include="Build.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\J-----建筑</Filter>
+    </ClInclude>
+    <ClInclude Include="Effects.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\T-----特效</Filter>
+    </ClInclude>
+    <ClInclude Include="Callback.h">
+      <Filter>H-----回调函数</Filter>
+    </ClInclude>
+    <ClInclude Include="ResourceCompound.h">
+      <Filter>Z------资源合成</Filter>
+    </ClInclude>
+    <ClInclude Include="TrackPath.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\S-----摄像机\摄像机漫游</Filter>
+    </ClInclude>
+    <ClInclude Include="FlowAnim.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\T-----特效</Filter>
+    </ClInclude>
+    <ClInclude Include="Video.h">
+      <Filter>S-----视频</Filter>
+    </ClInclude>
+    <ClInclude Include="Particle.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\L-----粒子</Filter>
+    </ClInclude>
+    <ClInclude Include="Ball.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\Q-----球</Filter>
+    </ClInclude>
+    <ClInclude Include="CubeBox.h">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\H-----盒子</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="User.cpp">
+      <Filter>Z------字符转换</Filter>
+    </ClCompile>
+    <ClCompile Include="Shape.cpp">
+      <Filter>J------几何形状</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\场景</Filter>
+    </ClCompile>
+    <ClCompile Include="SceneManage.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\场景</Filter>
+    </ClCompile>
+    <ClCompile Include="Animate.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\动画</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\动画</Filter>
+    </ClCompile>
+    <ClCompile Include="Object.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\对象</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjectManage.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\对象</Filter>
+    </ClCompile>
+    <ClCompile Include="Gizmo.cpp">
+      <Filter>J------几何形状\画几何形状</Filter>
+    </ClCompile>
+    <ClCompile Include="Node.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\节点基类</Filter>
+    </ClCompile>
+    <ClCompile Include="Collider.cpp">
+      <Filter>J------几何形碰撞</Filter>
+    </ClCompile>
+    <ClCompile Include="PlateForm.cpp">
+      <Filter>P------平台类</Filter>
+    </ClCompile>
+    <ClCompile Include="GLmath.cpp">
+      <Filter>S------数学</Filter>
+    </ClCompile>
+    <ClCompile Include="Picture.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\图片</Filter>
+    </ClCompile>
+    <ClCompile Include="TextureManager.cpp">
+      <Filter>W------纹理管理</Filter>
+    </ClCompile>
+    <ClCompile Include="Audio4Bass.cpp">
+      <Filter>Y------音乐</Filter>
+    </ClCompile>
+    <ClCompile Include="Character.cpp">
+      <Filter>W------文字处理类</Filter>
+    </ClCompile>
+    <ClCompile Include="Button.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_Manage.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_Image.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Input.cpp">
+      <Filter>A------按键&amp;鼠标</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_Label.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation_UP.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\动画</Filter>
+    </ClCompile>
+    <ClCompile Include="Map0.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\地图</Filter>
+    </ClCompile>
+    <ClCompile Include="MapEX.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\地图</Filter>
+    </ClCompile>
+    <ClCompile Include="GridPicture.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\图片\格子图</Filter>
+    </ClCompile>
+    <ClCompile Include="GridPictureEX.cpp">
+      <Filter>%2a%2a%2a2D%2a%2a%2a\图片\格子图</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene3D.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\C-----场景</Filter>
+    </ClCompile>
+    <ClCompile Include="Node3D.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\J-----节点</Filter>
+    </ClCompile>
+    <ClCompile Include="Cobject3D.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\D-----对象</Filter>
+    </ClCompile>
+    <ClCompile Include="CobjectManage3D.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\D-----对象</Filter>
+    </ClCompile>
+    <ClCompile Include="Terrain.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\D-----地形</Filter>
+    </ClCompile>
+    <ClCompile Include="MouseTrack.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\S-----鼠标拖拽</Filter>
+    </ClCompile>
+    <ClCompile Include="Water.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\S-----水~~~~</Filter>
+    </ClCompile>
+    <ClCompile Include="Button3D.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\-----3D_UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_3D.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\-----3D_UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_Image3D.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\-----3D_UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_Label3D.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\-----3D_UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_Manage3D.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\-----3D_UI</Filter>
+    </ClCompile>
+    <ClCompile Include="SkyBox.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\T-----天空盒</Filter>
+    </ClCompile>
+    <ClCompile Include="SceneManage3D.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\C-----场景</Filter>
+    </ClCompile>
+    <ClCompile Include="Board.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\G-----公告板</Filter>
+    </ClCompile>
+    <ClCompile Include="Plant.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\Z-----植物</Filter>
+    </ClCompile>
+    <ClCompile Include="freeCamera.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\S-----摄像机</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\S-----摄像机</Filter>
+    </ClCompile>
+    <ClCompile Include="EngineButton.cpp">
+      <Filter>Y------引擎按钮</Filter>
+    </ClCompile>
+    <ClCompile Include="GLFont.cpp">
+      <Filter>W------文字处理类</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelTree.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\M----模型树</Filter>
+    </ClCompile>
+    <ClCompile Include="ResouceManage.cpp">
+      <Filter>Z------资源管理类</Filter>
+    </ClCompile>
+    <ClCompile Include="Build.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\J-----建筑</Filter>
+    </ClCompile>
+    <ClCompile Include="Effects.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\T-----特效</Filter>
+    </ClCompile>
+    <ClCompile Include="Callback.cpp">
+      <Filter>H-----回调函数</Filter>
+    </ClCompile>
+    <ClCompile Include="ResourceCompound.cpp">
+      <Filter>Z------资源合成</Filter>
+    </ClCompile>
+    <ClCompile Include="TrackPath.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\S-----摄像机\摄像机漫游</Filter>
+    </ClCompile>
+    <ClCompile Include="Video.cpp">
+      <Filter>S-----视频</Filter>
+    </ClCompile>
+    <ClCompile Include="Particle.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\L-----粒子</Filter>
+    </ClCompile>
+    <ClCompile Include="Ball.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\Q-----球</Filter>
+    </ClCompile>
+    <ClCompile Include="CubeBox.cpp">
+      <Filter>%2a%2a%2a3D%2a%2a%2a\H-----盒子</Filter>
+    </ClCompile>
+    <ClCompile Include="RadialBlur.cpp">
+      <Filter>T-----加速特效</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Engine.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

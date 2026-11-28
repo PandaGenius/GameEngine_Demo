@@ -1,0 +1,34 @@
+# ===== Visual Studio =====
+.vs/
+ipch/
+*.user
+*.aps
+*.VC.opendb
+*.VC.db
+*.suo
+
+# ===== 构建输出目录 =====
+Engine/Debug/
+Engine/x64/
+Engine/Release/
+assimpModel/Debug/
+assimpModel/x64/
+assimpModel/Release/
+Game/Debug/
+Game/x64/
+Game/Release/
+*.log
+*.tlog
+*.pdb
+*.obj
+*.idb
+*.lastbuildstate
+
+# ===== 自己工程的编译产物（VS 重新编译会生成）=====
+assimpModel/assimpModel.lib
+
+# ===== 地形编辑器生成的大图（运行时可重建，约 67MB）=====
+bin/res/混合图/alphaBlend.bmp
+
+# ===== 本地文档（不随代码仓库上传）=====
+CSDN专栏/
